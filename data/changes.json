@@ -2,6 +2,61 @@
   {
     "brand": "Nescafé",
     "url": "https://www.zepto.com/pn/nescafe-cafe-style-iced-latte-cold-coffee/pvid/35c93dee-67b3-4e06-82de-ae4d887d4a9d",
+    "checked_at": "2026-12-11T23:39:20.513340+00:00",
+    "events": [
+      {
+        "type": "no_change",
+        "detail": "No material change detected since previous check."
+      }
+    ]
+  },
+  {
+    "brand": "Sleepy Owl",
+    "url": "https://sleepyowl.co/collections/cold-brew-coffee",
+    "checked_at": "2026-12-11T23:39:20.513340+00:00",
+    "events": [
+      {
+        "type": "no_change",
+        "detail": "No material change detected since previous check."
+      }
+    ]
+  },
+  {
+    "brand": "POKKA",
+    "url": "https://pokkaindia.com/collections/coffee",
+    "checked_at": "2026-12-11T23:39:20.513340+00:00",
+    "events": [
+      {
+        "type": "no_change",
+        "detail": "No material change detected since previous check."
+      }
+    ]
+  },
+  {
+    "brand": "Blue Tokai",
+    "url": "https://bluetokaicoffee.com/collections/coffee-cans",
+    "checked_at": "2026-12-11T23:39:20.513340+00:00",
+    "events": [
+      {
+        "type": "no_change",
+        "detail": "No material change detected since previous check."
+      }
+    ]
+  },
+  {
+    "brand": "NERV",
+    "url": "https://drinknerv.com/",
+    "checked_at": "2026-12-11T23:39:20.513340+00:00",
+    "events": [
+      {
+        "type": "no_change",
+        "detail": "No material change detected since previous check."
+      }
+    ]
+  },
+  {
+    "brand": "Nescafé",
+    "url": "https://www.zepto.com/pn/nescafe-cafe-style-iced-latte-cold-coffee/pvid/35c93dee-67b3-4e06-82de-ae4d887d4a9d",
     "checked_at": "2026-12-10T22:56:44.452822+00:00",
     "events": [
       {
@@ -1041,65 +1096,6 @@
     "brand": "NERV",
     "url": "https://drinknerv.com/",
     "checked_at": "2026-11-21T14:44:09.652864+00:00",
-    "events": [
-      {
-        "type": "no_change",
-        "detail": "No material change detected since previous check."
-      }
-    ]
-  },
-  {
-    "brand": "Nescafé",
-    "url": "https://www.zepto.com/pn/nescafe-cafe-style-iced-latte-cold-coffee/pvid/35c93dee-67b3-4e06-82de-ae4d887d4a9d",
-    "checked_at": "2026-11-20T15:32:58.847281+00:00",
-    "events": [
-      {
-        "type": "no_change",
-        "detail": "No material change detected since previous check."
-      }
-    ]
-  },
-  {
-    "brand": "Sleepy Owl",
-    "url": "https://sleepyowl.co/collections/cold-brew-coffee",
-    "checked_at": "2026-11-20T15:32:58.847281+00:00",
-    "events": [
-      {
-        "type": "no_change",
-        "detail": "No material change detected since previous check."
-      }
-    ]
-  },
-  {
-    "brand": "POKKA",
-    "url": "https://pokkaindia.com/collections/coffee",
-    "checked_at": "2026-11-20T15:32:58.847281+00:00",
-    "events": [
-      {
-        "type": "page_content_changed",
-        "detail": "Source page content changed since previous check."
-      },
-      {
-        "type": "price_signal_removed",
-        "detail": "Previously observed price signals no longer found: [699.0, 999.0, 1499.0]"
-      }
-    ]
-  },
-  {
-    "brand": "Blue Tokai",
-    "url": "https://bluetokaicoffee.com/collections/coffee-cans",
-    "checked_at": "2026-11-20T15:32:58.847281+00:00",
-    "events": [
-      {
-        "type": "no_change",
-        "detail": "No material change detected since previous check."
-      }
-    ]
-  },
-  {
-    "brand": "NERV",
-    "url": "https://drinknerv.com/",
-    "checked_at": "2026-11-20T15:32:58.847281+00:00",
     "events": [
       {
         "type": "no_change",
